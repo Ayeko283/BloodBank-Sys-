@@ -83,5 +83,6 @@ A comprehensive web-based Blood Bank Management System designed to streamline bl
 
 ### Step 1: Download the System
 ```bash
-git clone https://github.com/yourusername/blood-bank-system.git
+git clone https://github.com/Ayeko283/blood-bank-system.git
+
 cd blood-bank-system
